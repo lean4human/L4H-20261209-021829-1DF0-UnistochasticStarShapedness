@@ -9,5 +9,36 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-021829-1DF0-UnistochasticStarShapedness",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $d>3$ be an integer and let $W_d$ be the $d\\times d$ matrix with every entry equal to $1/d$. Write $\\mathcal U_d$ for the real bistochastic matrices $B$ of order $d$ for which there exists a complex unitary $U$ with $B_{jk}=|U_{jk}|^2$ for every $j,k$.\n\nIs $\\mathcal U_d$ star-shaped about $W_d$ in every such dimension? Equivalently, for every $B\\in \\mathcal U_d$ and every real $\\lambda\\in[0,1]$, does\n$$\nB'(\\lambda)=(1-\\lambda)B+\\lambda W_d\\in \\mathcal U_d\n$$\nhold?",
+          "title": "Star-shapedness of unistochastic matrices about the flat matrix",
+          "value": "An affirmative answer would give a segment to $W_d$ from every unistochastic matrix, describing the radial geometry of this subset of the Birkhoff polytope."
+        },
+        "zh": {
+          "statement": "设 $d>3$ 为整数，$W_d$ 为每个条目都等于 $1/d$ 的 $d\\times d$ 矩阵。记 $\\mathcal U_d$ 为满足下列条件的 $d$ 阶实双随机矩阵 $B$ 的集合：存在复酉矩阵 $U$，使得对所有 $j,k$ 都有 $B_{jk}=|U_{jk}|^2$。\n\n对每个这样的维数，集合 $\\mathcal U_d$ 是否关于 $W_d$ 星形？等价地，对任意 $B\\in \\mathcal U_d$ 和任意实数 $\\lambda\\in[0,1]$，是否都有\n$$\nB'(\\lambda)=(1-\\lambda)B+\\lambda W_d\\in \\mathcal U_d\n$$\n成立？",
+          "title": "酉随机矩阵集合关于平坦矩阵的星形性",
+          "value": "若答案为是，每个酉随机矩阵到 $W_d$ 的整条线段都落在酉随机集合中，从而刻画该集合在 Birkhoff 多面体中的径向几何。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Grzegorz Rajchel-Mieldzioć",
+          "Kamil Korzekwa",
+          "Zbigniew Puchała",
+          "Karol Życzkowski"
+        ],
+        "locator": "§ V, p. 13, paragraph beginning “Our investigations brought us one step closer”, “the star-shapedness of the set of unistochastic matrices”.",
+        "path": "README.md",
+        "prior_credit": "Section IV.A cites Bengtsson, Ericsson, Kuś, Tadej and Życzkowski [18] for the conjecture and for the previously observed order-three result. Corollary 16 proves the order-three assertion. Theorem 14 proves radial closure for bracelet and factorisable matrices in every dimension. The fixed TrureTuring results include an exact order-four pointwise membership test and radial closure on the order-four slice with three equal columns.",
+        "revision": "2311425a0ed7a74995328a705ab5f7317862ad5b",
+        "sha256": "4bfbbb43fe518e2137844ef0c688773b49b73e8f92aba9fca900585e52f6b40e"
+      },
+      "state": "preparing",
+      "target_digest": "628459d8ca05c108ad50c7ccdb2913d41ee5cf90b0dfb9ea1c38c46cddc845b7"
+    }
+  }
 }
